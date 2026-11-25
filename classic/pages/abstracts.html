@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Registration and Abstract Submission | International Conference on Data AI and Computational Science</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/abstracts.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" integrity="sha512-+4zCK9k+qNFUR5X+cKL9EIR+ZOhtIloNl9GIKS57V1MyNsYpYcUrUeQc9vNfzsWfV28IaLL3i96P9sdNyeRssA==" crossorigin="anonymous" />
+  </head>
+  <body>
+    <div id="preloader">
+      <span class="loader"><span class="loader-inner"></span></span>
+  </div>
+  <div id="content" style="display: none;">
+
+    <div class="wholenavbar">
+        <div class="sideimage cdsalogo">
+            <a href="../index.html">
+                <img src="../assests/cdsalogo1.png" alt="CDSA reference logo" class="i1">
+            </a>
+        </div>
+        <div class = "navbar" id="navlinks">
+            <i class="fa fa-times fa" onclick="hidemenu()" id="close"></i>
+            <ul class="ul">
+                <li><a href="about.html" class="nav">About</a></li>
+                <li><a href="organisers.html" class="nav">Organisers</a></li>
+                <li><a href="speakers.html" class="nav">Speakers</a></li>
+                <li><a href="venue.html" class="nav">Venue</a></li>
+                <li><a href="accomodation.html" class="nav">Accommodation</a></li>
+                <li><a href="schedule.html" class="nav">Schedule</a></li>
+                <li><a href="poster.html" class="nav">Poster</a></li>
+                
+                <li><a href="gallery.html" class="nav">Gallery</a></li>
+                <li><a href="contact.html" class="nav">Contact</a></li>
+                <li class="nav-split">
+                    <a href="abstracts.html" class="nav">
+                        Registration &amp; Abstract<span class="split-break"> &#8202;</span><span class="split-bottom">Submission</span>
+                    </a>
+                </li>
+
+            
+                    <li><a href="abstract_book.html" class="nav">Abstract Book</a></li>
+                    <li><a href="awards.html" class="nav">Awards &amp; Sponsorship</a></li>
+                </ul>
+        </div>
+        <i class="fa fa-bars" onclick="showmenu()" id="bars"></i>
+        <div class="sideimage daulogo">
+          <a href="../index.html">
+            <img src="../assests/DAU_logo.jpg" alt="Dhirubhai Ambani University" class="i1 i2">
+          </a>
+        </div>
+    </div>
+    <section class = "abstracts-section">
+      <div class = "abstracts-bg">
+        <h3>Registration and Abstract Submission · 4–6 March 2027</h3>
+        <h2>Registration and Abstract Submission</h2>
+        <div class = "line">
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+        <!-- <p class = "text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Assumenda iste facilis quos impedit fuga nobis modi debitis laboriosam velit reiciendis quisquam alias corporis, maxime enim, optio ab dolorum sequi qui.</p> -->
+      </div>
+
+        <div class="registration-info">
+            <div class="reg-box participate">
+            <h3>How to Participate</h3>
+            <p>
+                Registration and abstract submission details for March 2027 are pending.
+            </p>
+            </div>
+
+            <div class="reg-box details">
+            <h3>Registration Fees from CDSA 2026</h3>
+            <ul>
+                <li><strong>Masters/PhD participants:</strong> Rs. 4000 + GST (18%) = Rs. 4720 (includes registration kit, shared hostel accommodation, breakfast, tea/coffee and lunch on conference days, conference dinner)</li>
+                <li><strong>Post-doc/Faculty/Industry participants:</strong> Rs. 6000 + GST (18%) = Rs. 7080 (includes registration kit, tea/coffee and lunch on conference days, conference dinner)</li>
+                <li><strong>Foreign participants:</strong> $100 + GST (18%) = $118 or Rs. 10000 (includes registration kit, tea/coffee and lunch on conference days, conference dinner)</li>
+                <li><strong>DAU participants</strong> will get 50% discount on registration</li>
+            </ul>
+            </div>
+        </div>
+        <hr class="section-divider">
+
+        <div class="abstract-submission-section">
+            <div class="horizontal-heading">
+                <span>Abstract Submission</span>
+            </div>
+            <p class="abstract-text">
+                CDSA 2026 used the following abstract format for reference. A one-page extended abstract of your research (published/unpublished) is accepted for contributary presentation (oral/poster). 
+                The abstract can be submitted in .pdf/.tex/.docx format along with all necessary supporting files. 
+                This one page extended abstract should contain the title, author(s), affiliation, abstract of the work and references.
+            </p>
+        </div>
+        <div class="abstract-download">
+            <a href="abstract_format.zip" download>Click to download Latex format</a>
+            <a href="abstract_pdf.pdf" download>Sample Abstract format (PDF)</a>
+        </div>
+
+        <hr class="section-divider">
+        <div class="abstract-submission-section">
+            <div class="horizontal-heading"><span>CDSA 2026 Reference</span></div>
+            <p class="abstract-text">The January 2026 site has the previous edition’s registration and payment information.</p>
+            <div class="abstract-download">
+                <a href="https://cdsa.daiict.ac.in/pages/abstracts.html">View CDSA 2026 Registration Details</a>
+            </div>
+        </div>
+    </section>
+  </div>
+
+    <div id="footer-placeholder"></div>
+    <script>
+      
+      // Load footer dynamically
+      fetch('footer.html')
+          .then(response => response.text())
+          .then(data => {
+              document.getElementById('footer-placeholder').innerHTML = data;
+          })
+          .catch(error => console.error('Error loading footer:', error));
+
+        var navbar = document.getElementById("navlinks");
+        var bars = document.getElementById("bars");
+        var close1 = document.getElementById("close");
+        const navLinks = document.querySelectorAll(".nav");
+
+        function removeActiveClass() {
+    navLinks.forEach(link => {
+        link.classList.remove("active");
+        link.removeAttribute("onclick"); // Remove onclick from all links
+        link.style.pointerEvents = "auto"; // Enable clicking again for other links
+    });
+}
+
+// Highlight the active link based on current URL
+function highlightActiveLink() {
+    const currentPage = window.location.pathname.split("/").pop();
+
+    // Remove active class and reset onclick for all links before adding it to the current one
+    removeActiveClass();
+
+    navLinks.forEach(link => {
+        if (link.getAttribute("href") === currentPage) {
+            link.classList.add("active");
+            link.style.pointerEvents = "none"; // Make active link unclickable
+        }
+    });
+}
+         window.onload = function () {
+            setTimeout(function () {
+                document.getElementById('preloader').style.display = 'none';
+                document.getElementById('content').style.display = 'block';
+                highlightActiveLink();
+            }, 1000);
+        };
+        // close1.style.display = "none";
+        function hidemenu(){
+            if (window.innerWidth <= 1160) {
+            navbar.style.left = "-400px";
+            bars.style.display = "inline-block"; // Show the bars again
+            close1.style.display = "none"; // Hide the close icon
+        }
+        }
+        function showmenu(){
+            if (window.innerWidth <= 1160) {
+            navbar.style.left = "-100px";
+            bars.style.display = "none"; // Hide the bars
+            close1.style.display = "inline-block"; // Show the close icon
+        }
+        }
+        window.addEventListener("resize", function () {
+    if (window.innerWidth > 1160) {
+        
+        bars.style.display = "none"; // Hide bars on larger screens
+        close1.style.display = "none"; // Hide close icon
+    } else {
+        
+        bars.style.display = "inline-block"; // Show bars for smaller screens
+    }
+});
+  </script>
+  </body>
+</html>

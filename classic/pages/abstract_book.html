@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="../css/index.css">
+<link rel="stylesheet" href="../css/accomodation.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" integrity="sha512-+4zCK9k+qNFUR5X+cKL9EIR+ZOhtIloNl9GIKS57V1MyNsYpYcUrUeQc9vNfzsWfV28IaLL3i96P9sdNyeRssA==" crossorigin="anonymous" />
+    <title>Abstract Book | International Conference on Data AI and Computational Science</title>
+</head>
+<body>
+    <div id="preloader">
+        <span class="loader"><span class="loader-inner"></span></span>
+    </div>
+    <div id="content" style="display: none;">
+    <div class="wholenavbar">
+        <div class="sideimage cdsalogo">
+            <a href="../index.html">
+                <img src="../assests/cdsalogo1.png" alt="CDSA reference logo" class="i1">
+            </a>
+        </div>
+        <div class = "navbar" id="navlinks">
+            <i class="fa fa-times fa" onclick="hidemenu()" id="close"></i>
+           <ul class="ul">
+                    <li><a href="about.html" class="nav">About</a></li>
+                    <li><a href="organisers.html" class="nav">Organisers</a></li>
+                    <li><a href="speakers.html" class="nav">Speakers</a></li>
+                    <li><a href="venue.html" class="nav">Venue</a></li>
+                    <li><a href="accomodation.html" class="nav">Accommodation</a></li>
+                    <li><a href="schedule.html" class="nav">Schedule</a></li>
+                    <li><a href="poster.html" class="nav">Poster</a></li>
+                    <li><a href="gallery.html" class="nav">Gallery</a></li>
+                    <li><a href="contact.html" class="nav">Contact</a></li>
+                    <li class="nav-split">
+                        <a href="abstracts.html" class="nav">
+                            Registration &amp; Abstract<span class="split-break"> &#8202;</span><span class="split-bottom">Submission</span>
+                        </a>
+                    </li>
+                
+                    <li><a href="abstract_book.html" class="nav">Abstract Book</a></li>
+                    <li><a href="awards.html" class="nav">Awards &amp; Sponsorship</a></li>
+                </ul>
+</div>
+        <i class="fa fa-bars" onclick="showmenu()" id="bars"></i>
+        <div class="sideimage daulogo">
+            <a href="../index.html">
+                <img src="../assests/DAU_logo.jpg" alt="Dhirubhai Ambani University" class="i1 i2">
+            </a>
+        </div>
+    </div>
+    <div class="container">
+        <h1>Abstract Book</h1>
+        <p>4–6 March 2027</p>
+        <p>The March 2027 abstract book is pending.</p>
+        <p><a href="https://cdsa.daiict.ac.in/pages/abstract_book.html">View the CDSA 2026 Abstract Book</a></p>
+    </div>
+    </div>
+    <script>
+        var navbar = document.getElementById("navlinks");
+        var bars = document.getElementById("bars");
+        var close1 = document.getElementById("close");
+        const navLinks = document.querySelectorAll(".nav");
+
+        function removeActiveClass() {
+    navLinks.forEach(link => {
+        link.classList.remove("active");
+        link.removeAttribute("onclick"); // Remove onclick from all links
+        link.style.pointerEvents = "auto"; // Enable clicking again for other links
+    });
+}
+
+// Highlight the active link based on current URL
+function highlightActiveLink() {
+    const currentPage = window.location.pathname.split("/").pop();
+
+    // Remove active class and reset onclick for all links before adding it to the current one
+    removeActiveClass();
+
+    navLinks.forEach(link => {
+        if (link.getAttribute("href") === currentPage) {
+            link.classList.add("active");
+            link.style.pointerEvents = "none"; // Make active link unclickable
+        }
+    });
+}
+        window.onload = function () {
+            setTimeout(function () {
+                document.getElementById('preloader').style.display = 'none';
+                document.getElementById('content').style.display = 'block';
+                highlightActiveLink();
+            }, 1000);
+        };
+        // close1.style.display = "none";
+        function hidemenu(){
+            if (window.innerWidth <= 1160) {
+            navbar.style.left = "-400px";
+            bars.style.display = "inline-block"; // Show the bars again
+            close1.style.display = "none"; // Hide the close icon
+        }
+        }
+        function showmenu(){
+            if (window.innerWidth <= 1160) {
+            navbar.style.left = "-100px";
+            bars.style.display = "none"; // Hide the bars
+            close1.style.display = "inline-block"; // Show the close icon
+        }
+        }
+        window.addEventListener("resize", function () {
+    if (window.innerWidth > 1160) {
+        
+        bars.style.display = "none"; // Hide bars on larger screens
+        close1.style.display = "none"; // Hide close icon
+    } else {
+        
+        bars.style.display = "inline-block"; // Show bars for smaller screens
+    }
+});
+    </script>
+</body>
+</html>

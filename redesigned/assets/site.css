@@ -25,7 +25,7 @@ h3 { font-size: 1.1rem; }
 .wrap { width: min(100% - 3rem, 76rem); margin-inline: auto; }
 .skip { position: absolute; z-index: 5; top: .5rem; left: .75rem; padding: .6rem 1rem; background: white; transform: translateY(-160%); }
 .skip:focus { transform: none; }
-.site-header { border-bottom: 1px solid var(--line); position: relative; z-index: 2; }
+.site-header { border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 2; }
 .header-inner { display: flex; align-items: center; gap: clamp(.75rem, 2.5vw, 1.65rem); min-height: 6.75rem; padding-block: .85rem; }
 .site-header { background: var(--navy); color: white; }
 .site-header :focus-visible { outline-color: var(--accent); }
@@ -118,6 +118,12 @@ h3 { font-size: 1.1rem; }
 .footer-main { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 2rem; padding: 2.35rem 0 1.55rem; }
 .footer-title { text-decoration: none; font-weight: 750; }
 .footer-main p, .footer-bottom { color: #e0e6f5; }
+.footer-partners { display: flex; flex-wrap: wrap; gap: 1.35rem 3rem; border-top: 1px solid #465477; padding: 1.35rem 0; }
+.footer-partners h2 { font-size: 1.05rem; margin-bottom: .65rem; }
+.sponsor-logos { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; }
+.sponsor-logos img { width: 8.5rem; height: 3.7rem; object-fit: contain; padding: .28rem; background: #fff; }
+.schedule-pdf { width: 100%; height: min(75vh, 56rem); min-height: 24rem; border: 1px solid var(--line); margin-top: 1rem; display: block; }
+.award-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; margin-top: 1rem; }
 .footer-main nav { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; }
 .footer-main nav a { text-underline-offset: .2em; }
 .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .35rem 1rem; padding: .9rem 0 1.2rem; border-top: 1px solid #465477; font-size: .86rem; }
@@ -126,6 +132,7 @@ h3 { font-size: 1.1rem; }
   .brand-logo { width: 5.35rem; }
   .conference-mark { width: 2.8rem; font-size: 1rem; }
   .menu-toggle { flex: none; }
+  .site-nav { max-height: min(50vh, 25rem); overflow-y: auto; }
   .nav-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1rem; padding-block: .4rem; }
   .nav-links a { border-bottom-width: 1px; border-bottom-color: var(--line); }
 }

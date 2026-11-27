@@ -1,118 +1,56 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <link rel="stylesheet" href="../css/index.css">
-<link rel="stylesheet" href="../css/gallery.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" integrity="sha512-+4zCK9k+qNFUR5X+cKL9EIR+ZOhtIloNl9GIKS57V1MyNsYpYcUrUeQc9vNfzsWfV28IaLL3i96P9sdNyeRssA==" crossorigin="anonymous" />
-    <title>Gallery | International Conference on Data AI and Computational Science</title>
-</head>
-<body>
-    <div id="preloader">
-        <span class="loader"><span class="loader-inner"></span></span>
-    </div>
-    <div id="content" style="display: none;">
-    <div class="wholenavbar">
-        <div class="sideimage cdsalogo">
-            <a href="../index.html">
-                <img src="../assests/cdsalogo1.png" alt="CDSA reference logo" class="i1">
-            </a>
-        </div>
-        <div class = "navbar" id="navlinks">
-            <i class="fa fa-times fa" onclick="hidemenu()" id="close"></i>
-            <ul class="ul">
-                    <li><a href="about.html" class="nav">About</a></li>
-                    <li><a href="organisers.html" class="nav">Organisers</a></li>
-                    <li><a href="speakers.html" class="nav">Speakers</a></li>
-                    <li><a href="venue.html" class="nav">Venue</a></li>
-                    <li><a href="accomodation.html" class="nav">Accommodation</a></li>
-                    <li><a href="schedule.html" class="nav">Schedule</a></li>
-                    <li><a href="poster.html" class="nav">Poster</a></li>
-                    <li><a href="gallery.html" class="nav">Gallery</a></li>
-                    <li><a href="contact.html" class="nav">Contact</a></li>
-                    <li class="nav-split">
-                        <a href="abstracts.html" class="nav">
-                            Registration &amp; Abstract<span class="split-break"> &#8202;</span><span class="split-bottom">Submission</span>
-                        </a>
-                    </li>
-                
-                    <li><a href="abstract_book.html" class="nav">Abstract Book</a></li>
-                    <li><a href="awards.html" class="nav">Awards &amp; Sponsorship</a></li>
-                </ul>
-        </div>
-        <i class="fa fa-bars" onclick="showmenu()" id="bars"></i>
-        <div class="sideimage daulogo">
-            <a href="../index.html">
-                <img src="../assests/DAU_logo.jpg" alt="Dhirubhai Ambani University" class="i1 i2">
-            </a>
-        </div>
-    </div>
-    <div class="container">
-        <h1>Yet to be uploaded..</h1>
-    </div>
-    </div>
-    <script>
-        var navbar = document.getElementById("navlinks");
-        var bars = document.getElementById("bars");
-        var close1 = document.getElementById("close");
-        const navLinks = document.querySelectorAll(".nav");
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="../css/index.css" rel="stylesheet"/>
+<link href="../css/gallery.css" rel="stylesheet"/>
+<link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" integrity="sha512-+4zCK9k+qNFUR5X+cKL9EIR+ZOhtIloNl9GIKS57V1MyNsYpYcUrUeQc9vNfzsWfV28IaLL3i96P9sdNyeRssA==" rel="stylesheet">
+<title>Gallery | International Conference on Data AI and Computational Science</title>
+</link><link href="../css/footer.css" rel="stylesheet"/><link href="../css/classic-updates.css" rel="stylesheet"/><script defer="" src="../javascript/classic-updates.js"></script><meta content="Photographs from past CDSA conferences." name="description"/></head>
+<body><a class="classic-skip" href="#main">Skip to content</a><header class="wholenavbar classic-header">
+<div class="sideimage cdsalogo">
+<a aria-label="Conference home" href="../index.html"><span aria-hidden="true" class="classic-mark">DA<br/>CS</span></a>
+</div>
+<button aria-controls="navlinks" aria-expanded="false" class="menu-toggle" hidden="" type="button">Menu</button><nav aria-label="Main navigation" class="navbar site-nav" id="navlinks">
 
-        function removeActiveClass() {
-    navLinks.forEach(link => {
-        link.classList.remove("active");
-        link.removeAttribute("onclick"); // Remove onclick from all links
-        link.style.pointerEvents = "auto"; // Enable clicking again for other links
-    });
-}
+<ul class="ul"><li><a class="nav" href="../index.html">Home</a></li><li><a class="nav" href="../pages/about.html">About</a></li><li><a class="nav" href="../pages/organisers.html">Organisers</a></li><li><a class="nav" href="../pages/speakers.html">Speakers</a></li><li><a class="nav" href="../pages/schedule.html">Schedule</a></li><li><a class="nav" href="../pages/venue.html">Venue</a></li><li><a class="nav" href="../pages/accomodation.html">Accommodation</a></li><li><a class="nav" href="../pages/poster.html">Poster</a></li><li><a class="nav" href="../pages/abstract_book.html">Abstract Book</a></li><li><a class="nav" href="../pages/awards.html">Awards &amp; Sponsorship</a></li><li><a aria-current="page" class="nav" href="../pages/gallery.html">Gallery</a></li><li><a class="nav" href="../pages/contact.html">Contact</a></li><li><a class="nav" href="../pages/abstracts.html">Registration &amp; Abstracts</a></li></ul>
+</nav>
 
-// Highlight the active link based on current URL
-function highlightActiveLink() {
-    const currentPage = window.location.pathname.split("/").pop();
-
-    // Remove active class and reset onclick for all links before adding it to the current one
-    removeActiveClass();
-
-    navLinks.forEach(link => {
-        if (link.getAttribute("href") === currentPage) {
-            link.classList.add("active");
-            link.style.pointerEvents = "none"; // Make active link unclickable
-        }
-    });
-}
-        window.onload = function () {
-            setTimeout(function () {
-                document.getElementById('preloader').style.display = 'none';
-                document.getElementById('content').style.display = 'block';
-                highlightActiveLink();
-            }, 1000);
-        };
-        // close1.style.display = "none";
-        function hidemenu(){
-            if (window.innerWidth <= 1160) {
-            navbar.style.left = "-400px";
-            bars.style.display = "inline-block"; // Show the bars again
-            close1.style.display = "none"; // Hide the close icon
-        }
-        }
-        function showmenu(){
-            if (window.innerWidth <= 1160) {
-            navbar.style.left = "-100px";
-            bars.style.display = "none"; // Hide the bars
-            close1.style.display = "inline-block"; // Show the close icon
-        }
-        }
-        window.addEventListener("resize", function () {
-    if (window.innerWidth > 1160) {
-        
-        bars.style.display = "none"; // Hide bars on larger screens
-        close1.style.display = "none"; // Hide close icon
-    } else {
-        
-        bars.style.display = "inline-block"; // Show bars for smaller screens
-    }
-});
-    </script>
-</body>
+<div class="sideimage daulogo">
+<a href="../pages/venue.html">
+<img alt="Dhirubhai Ambani University" class="i1 i2" src="../assests/DAU_logo.jpg"/>
+</a>
+</div>
+</header><main class="classic-main" id="main">
+<section class="page-intro contact-bg"><div class="wrap">
+<a class="breadcrumb" href="../index.html">Home</a>
+<h1>Gallery</h1>
+<p>Photographs from past CDSA conferences.</p>
+</div></section>
+<div class="wrap page-content"><section aria-label="Conference photos" class="gallery-grid"><a href="../assests/gallery-1000.webp"><img alt="CDSA conference archive photograph 1" loading="lazy" src="../assests/gallery-1000.webp"/></a><a href="../assests/gallery-1001.webp"><img alt="CDSA conference archive photograph 2" loading="lazy" src="../assests/gallery-1001.webp"/></a><a href="../assests/gallery-1642.webp"><img alt="CDSA conference archive photograph 3" loading="lazy" src="../assests/gallery-1642.webp"/></a><a href="../assests/gallery-1002.webp"><img alt="CDSA conference archive photograph 4" loading="lazy" src="../assests/gallery-1002.webp"/></a><a href="../assests/gallery-1437.webp"><img alt="CDSA conference archive photograph 5" loading="lazy" src="../assests/gallery-1437.webp"/></a><a href="../assests/gallery-1003.webp"><img alt="CDSA conference archive photograph 6" loading="lazy" src="../assests/gallery-1003.webp"/></a><a href="../assests/gallery-1004.webp"><img alt="CDSA conference archive photograph 7" loading="lazy" src="../assests/gallery-1004.webp"/></a></section></div>
+</main><footer class="footer classic-footer">
+<div class="wrap">
+<div class="footer-main">
+<div>
+<a class="footer-title" href="../index.html">International Conference on Data AI and Computational Science</a>
+<p>4–6 March 2027 · Gandhinagar, India</p>
+</div>
+<nav aria-label="Footer navigation">
+<a href="../pages/about.html">About</a>
+<a href="../pages/venue.html">Venue</a>
+<a href="../pages/contact.html">Contact</a>
+</nav>
+</div>
+<div class="footer-partners">
+<section><h2>Organised by</h2><p>Dhirubhai Ambani University</p></section>
+<section><h2>Sponsored by</h2><div class="sponsor-logos">
+<img alt="Dhirubhai Ambani University" height="326" loading="lazy" src="../assests/DAU_logo.jpg" width="602"/>
+<img alt="Smart Energy Learning Center" height="114" loading="lazy" src="../assests/selc-logo.png" width="417"/>
+</div></section>
+</div>
+<div class="footer-bottom"><span>© 2027 Conference Website</span><span>Website by Kaival Mehta and Aaryansinh shaurya</span></div>
+</div>
+</footer></body>
 </html>

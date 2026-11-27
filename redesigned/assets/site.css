@@ -112,7 +112,7 @@ h3 { font-size: 1.1rem; }
 .venue-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 1rem; }
 .venue-grid iframe { width: 100%; min-height: 18rem; border: 1px solid var(--line); border-radius: .28rem; }
 .fee-list { padding-left: 1.3rem; }
-.registration-destination { scroll-margin-top: 12rem; }
+.registration-destination { scroll-margin-top: 14rem; }
 .fee-list li + li { margin-top: .6rem; }
 .site-footer { background: var(--navy); color: var(--white); }
 .site-footer :focus-visible, .event-strip :focus-visible { outline-color: var(--accent); }
